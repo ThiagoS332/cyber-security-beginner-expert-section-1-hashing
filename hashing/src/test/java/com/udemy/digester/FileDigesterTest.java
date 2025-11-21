@@ -26,6 +26,7 @@ public class FileDigesterTest {
         String checksumHash = fileDigester.generateChecksumHash();
 
         assert !checksumHash.equals("e78fdb2eca221b2f92c1bf03d111eb42");
+        assert checksumHash.equals("f6e7db2eca443b2f92c1bf03d849df76");
     }
 
     @Test
